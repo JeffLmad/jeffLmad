@@ -1,9 +1,7 @@
 <h1>Olá! Eu sou Jefferson Luiz, ou só Jeff ✌😉</h1>
 
 <ul>
-<li>Moro no Rio de Janeiro</li>
-<li>Backend</li>
-<li>Baixista nas horas vagas</li>
+<li>Rio de janeiro</li>
 </ul>
 
  <h2>Conecte-se comigo:</h2>
